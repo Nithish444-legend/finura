@@ -9,7 +9,6 @@ import { getFirestore } from "firebase/firestore";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyD1Tw2HCKbB81A53KJyVTeDAkY6Fp4rEAE",
   authDomain: "finance-tracker-d6537.firebaseapp.com",
   projectId: "finance-tracker-d6537",
   storageBucket: "finance-tracker-d6537.firebasestorage.app",
